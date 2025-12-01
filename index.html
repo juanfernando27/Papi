@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz 49° Cumpleaños Papá</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas-birthday-cake"></i> Feliz Cumpleaños Papá
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#mensaje">Mensaje</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#galeria">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#recuerdos">Recuerdos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Principal -->
+    <section id="inicio" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1 class="display-1 fw-bold">¡Feliz Cumpleaños!</h1>
+                        <h2 class="display-4">Papá</h2>
+                        <div class="edad-container my-4">
+                            <div class="edad-box">
+                                <span class="numero">49</span>
+                                <span class="texto">Años</span>
+                            </div>
+                        </div>
+                        <p class="lead">Celebrando 49 años de vida, amor y sabiduría</p>
+                        <p class="fecha-nacimiento">
+                            <i class="fas fa-calendar-alt"></i> 1 de Diciembre de 1976
+                        </p>
+                        <button id="playAudio" class="btn btn-primary btn-lg mt-3">
+                            <i class="fas fa-music"></i> Reproducir Música
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <div class="frame">
+                            <div class="cake-container">
+                                <div class="cake">
+                                    <div class="layer layer-bottom"></div>
+                                    <div class="layer layer-middle"></div>
+                                    <div class="layer layer-top"></div>
+                                    <div class="icing"></div>
+                                    <div class="candle">
+                                        <div class="flame"></div>
+                                    </div>
+                                    <div class="candle candle-right">
+                                        <div class="flame"></div>
+                                    </div>
+                                    <div class="candle candle-left">
+                                        <div class="flame"></div>
+                                    </div>
+                                </div>
+                                <div class="plate"></div>
+                            </div>
+                            <div class="confetti"></div>
+                            <div class="confetti"></div>
+                            <div class="confetti"></div>
+                            <div class="confetti"></div>
+                            <div class="confetti"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Mensaje -->
+    <section id="mensaje" class="message-section py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="message-card p-5">
+                        <h2 class="text-center mb-4">
+                            <i class="fas fa-heart text-danger"></i> Para el Mejor Papá del Mundo
+                        </h2>
+                        <div class="message-content">
+                            <p class="fs-5">Querido Papá,</p>
+                            <p class="fs-5">Hoy celebramos 49 años de tu increíble vida. Cada uno de estos años ha estado lleno de amor, sacrificio y enseñanzas invaluables que han formado la persona que soy hoy.</p>
+                            <p class="fs-5">Recuerdo con cariño cada momento que hemos compartido, desde las lecciones más simples hasta los consejos más sabios. Tu fortaleza, tu bondad y tu sentido del humor han sido un faro en nuestras vidas.</p>
+                            <p class="fs-5">En este día especial, quiero que sepas lo agradecido que estoy por tenerte como padre. Eres mi héroe, mi guía y mi mejor amigo. Que este nuevo año de vida te traiga salud, felicidad y todas las bendiciones que te mereces.</p>
+                            <p class="fs-5">¡Que cumplas muchos años más llenos de alegría, amor y sueños cumplidos!</p>
+                            <p class="signature mt-4">Con todo mi amor,<br><span>Tu hijo Juan Urbano</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Galería -->
+    <section id="galeria" class="gallery-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 display-4">Nuestros Mejores Recuerdos</h2>
+            <p class="text-center mb-5">Estas imágenes representan momentos especiales que hemos compartido contigo.</p>
+            
+            <div class="row g-4">
+                <!-- Las imágenes se cargarán desde la carpeta Imagenes -->
+                <div class="col-md-4 col-lg-2-4">
+                    <div class="gallery-item">
+                        <div class="image-container">
+                            <img src="Imagenes/foto1.jpg" class="img-fluid" alt="Recuerdo 1" onerror="this.src='https://images.unsplash.com/photo-1511988617509-a57c8a288659?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'">
+                            <div class="image-overlay">
+                                <p>Un momento especial</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-2-4">
+                    <div class="gallery-item">
+                        <div class="image-container">
+                            <img src="Imagenes/foto3.jpg" class="img-fluid" alt="Recuerdo 2" onerror="this.src='https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'">
+                            <div class="image-overlay">
+                                <p>Familia unida</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-2-4">
+                    <div class="gallery-item">
+                        <div class="image-container">
+                            <img src="Imagenes/foto1.jpg" class="img-fluid" alt="Recuerdo 3" onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'">
+                            <div class="image-overlay">
+                                <p>Te amo mucho papi</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-2-4">
+                    <div class="gallery-item">
+                        <div class="image-container">
+                            <img src="Imagenes/foto3.jpg" class="img-fluid" alt="Recuerdo 4" onerror="this.src='https://images.unsplash.com/photo-1530103862676-de8c9debad1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'">
+                            <div class="image-overlay">
+                                <p>Aventuras juntos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-2-4">
+                    <div class="gallery-item">
+                        <div class="image-container">
+                            <img src="Imagenes/foto1.jpg" class="img-fluid" alt="Recuerdo 5" onerror="this.src='https://images.unsplash.com/photo-1579546929662-711aa81148cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'">
+                            <div class="image-overlay">
+                                <p>Sonrisas compartidas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <button id="prevBtn" class="btn btn-outline-primary mx-2">
+                    <i class="fas fa-chevron-left"></i> Anterior
+                </button>
+                <button id="nextBtn" class="btn btn-outline-primary mx-2">
+                    Siguiente <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Recuerdos -->
+    <section id="recuerdos" class="memories-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 display-4">49 Momentos Especiales</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="memory-card p-4 h-100">
+                        <h3><i class="fas fa-gift text-warning"></i> Lo que más admiro de ti</h3>
+                        <ul class="mt-3">
+                            <li>Tu fortaleza ante las adversidades</li>
+                            <li>Tu sentido del humor en cualquier situación</li>
+                            <li>Tu capacidad para guiar a la familia</li>
+                            <li>Tu bondad con todos los que te rodean</li>
+                            <li>Tu sabiduría para aconsejar</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="memory-card p-4 h-100">
+                        <h3><i class="fas fa-star text-info"></i> Datos Curiosos de tu Vida</h3>
+                        <ul class="mt-3">
+                            <li>Naciste en 1976, en Iles Nariño</li>
+                            <li>Fuiste consejal a una muy temprana edad, eso habla de lo inteligente que eres</li>
+                            <li>Eres una persona muy versatil laboralmente, y con ello construiste un imperio</li>
+                            <li>Viviste la transición del cassette al CD y al streaming</li>
+                            <li>Eres parte de la generación que vio nacer internet</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="counter-container text-center mt-5 p-4">
+                <h3 class="mb-4">Tiempo celebrando tu vida</h3>
+                <div class="row justify-content-center">
+                    <div class="col-md-2 col-4">
+                        <div class="counter-box">
+                            <div id="years" class="counter-number">49</div>
+                            <div class="counter-label">Años</div>
+                        </div>
+                    </div>
+                    <div class="col-md-2 col-4">
+                        <div class="counter-box">
+                            <div id="months" class="counter-number">588</div>
+                            <div class="counter-label">Meses</div>
+                        </div>
+                    </div>
+                    <div class="col-md-2 col-4">
+                        <div class="counter-box">
+                            <div id="days" class="counter-number">17885</div>
+                            <div class="counter-label">Días</div>
+                        </div>
+                    </div>
+                    <div class="col-md-2 col-4 mt-3 mt-md-0">
+                        <div class="counter-box">
+                            <div id="hours" class="counter-number">429240</div>
+                            <div class="counter-label">Horas</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">© 2025 - Celebrando los 49 años del mejor papá del mundo</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">Con todo el amor de tu familia</p>
+                </div>
+            </div>
+            <div class="text-center mt-3">
+                <button id="toggleTheme" class="btn btn-sm btn-outline-light">
+                    <i class="fas fa-moon"></i> Cambiar Tema
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Audio para la música (oculto) -->
+    <audio id="birthdayAudio" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-happy-birthday-to-you-443.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Bootstrap JS y dependencias -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JavaScript Personalizado -->
+    <script src="script.js"></script>
+</body>
+</html>

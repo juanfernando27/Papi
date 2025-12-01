@@ -1,0 +1,518 @@
+/* Estilos personalizados para la página de cumpleaños */
+
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6f42c1;
+    --accent-color: #ff6b6b;
+    --light-color: #f8f9fa;
+    --dark-color: #212529;
+    --gold-color: #ffd700;
+    --shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark-color);
+    background-color: #f0f8ff;
+    transition: var(--transition);
+}
+
+body.dark-theme {
+    background-color: #121212;
+    color: #f8f9fa;
+}
+
+/* Navegación */
+.navbar {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    padding: 1rem 0;
+    box-shadow: var(--shadow);
+}
+
+.navbar-brand {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero-section {
+    padding-top: 80px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.dark-theme .hero-section {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+.hero-content h1 {
+    font-family: 'Dancing Script', cursive;
+    color: var(--primary-color);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.hero-content h2 {
+    color: var(--secondary-color);
+    margin-bottom: 1.5rem;
+}
+
+.dark-theme .hero-content h1,
+.dark-theme .hero-content h2 {
+    color: var(--gold-color);
+}
+
+.edad-container {
+    display: inline-block;
+}
+
+.edad-box {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.edad-box:hover {
+    transform: scale(1.05);
+}
+
+.edad-box .numero {
+    font-size: 4rem;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.edad-box .texto {
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+.fecha-nacimiento {
+    font-size: 1.2rem;
+    color: var(--secondary-color);
+    margin-top: 1rem;
+}
+
+.dark-theme .fecha-nacimiento {
+    color: #bbbbbb;
+}
+
+/* Pastel de cumpleaños animado */
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.cake-container {
+    position: relative;
+    width: 300px;
+    height: 300px;
+}
+
+.cake {
+    position: absolute;
+    width: 200px;
+    height: 150px;
+    bottom: 50px;
+    left: 50px;
+}
+
+.layer {
+    position: absolute;
+    border-radius: 10px;
+}
+
+.layer-bottom {
+    width: 200px;
+    height: 70px;
+    background: linear-gradient(to right, #8b4513, #a0522d);
+    bottom: 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.layer-middle {
+    width: 160px;
+    height: 60px;
+    background: linear-gradient(to right, #daa520, #ffd700);
+    bottom: 70px;
+    left: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.layer-top {
+    width: 120px;
+    height: 50px;
+    background: linear-gradient(to right, #ff6b6b, #ff8e8e);
+    bottom: 130px;
+    left: 40px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.icing {
+    position: absolute;
+    width: 200px;
+    height: 20px;
+    background: linear-gradient(to right, #ffc0cb, #ffb6c1);
+    border-radius: 50%;
+    bottom: 140px;
+    left: 0;
+}
+
+.candle {
+    position: absolute;
+    width: 10px;
+    height: 40px;
+    background: linear-gradient(to bottom, #ffffff, #ffd700);
+    border-radius: 5px;
+    bottom: 180px;
+    left: 95px;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+.candle-right {
+    left: 130px;
+}
+
+.candle-left {
+    left: 60px;
+}
+
+.flame {
+    position: absolute;
+    width: 15px;
+    height: 25px;
+    background: linear-gradient(to bottom, #ff4500, #ffd700);
+    border-radius: 50% 50% 20% 20%;
+    top: -25px;
+    left: -2.5px;
+    animation: flicker 1.5s infinite alternate;
+}
+
+@keyframes flicker {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); opacity: 0.9; }
+}
+
+.plate {
+    position: absolute;
+    width: 250px;
+    height: 15px;
+    background: linear-gradient(to right, #4682b4, #5f9ea0);
+    border-radius: 10px;
+    bottom: 35px;
+    left: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.confetti {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: var(--accent-color);
+    border-radius: 50%;
+    animation: fall 5s infinite linear;
+}
+
+.confetti:nth-child(2) {
+    background-color: var(--primary-color);
+    left: 20%;
+    animation-delay: 1s;
+}
+
+.confetti:nth-child(3) {
+    background-color: var(--secondary-color);
+    left: 40%;
+    animation-delay: 2s;
+}
+
+.confetti:nth-child(4) {
+    background-color: var(--gold-color);
+    left: 60%;
+    animation-delay: 3s;
+}
+
+.confetti:nth-child(5) {
+    background-color: #28a745;
+    left: 80%;
+    animation-delay: 4s;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-100px) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(500px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Sección de Mensaje */
+.message-section {
+    background-color: #f8f9fa;
+}
+
+.dark-theme .message-section {
+    background-color: #1e1e1e;
+}
+
+.message-card {
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.dark-theme .message-card {
+    background-color: #2d2d2d;
+    color: #f8f9fa;
+}
+
+.message-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.signature {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.8rem;
+    text-align: right;
+    color: var(--primary-color);
+}
+
+.dark-theme .signature {
+    color: var(--gold-color);
+}
+
+.signature span {
+    display: block;
+    font-size: 1.4rem;
+    margin-top: 0.5rem;
+}
+
+/* Galería */
+.gallery-section {
+    background: linear-gradient(135deg, #e9ecef 0%, #dee2e6 100%);
+}
+
+.dark-theme .gallery-section {
+    background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+}
+
+.col-lg-2-4 {
+    flex: 0 0 auto;
+    width: 20%;
+}
+
+@media (max-width: 992px) {
+    .col-lg-2-4 {
+        width: 33.333333%;
+    }
+}
+
+@media (max-width: 768px) {
+    .col-lg-2-4 {
+        width: 50%;
+    }
+}
+
+@media (max-width: 576px) {
+    .col-lg-2-4 {
+        width: 100%;
+    }
+}
+
+.gallery-item {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    height: 100%;
+}
+
+.gallery-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.image-container {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.image-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+    color: white;
+    padding: 1rem;
+    transform: translateY(100%);
+    transition: var(--transition);
+}
+
+.gallery-item:hover .image-overlay {
+    transform: translateY(0);
+}
+
+/* Sección de Recuerdos */
+.memories-section {
+    background-color: #f8f9fa;
+}
+
+.dark-theme .memories-section {
+    background-color: #1e1e1e;
+}
+
+.memory-card {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.dark-theme .memory-card {
+    background-color: #2d2d2d;
+    color: #f8f9fa;
+}
+
+.memory-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.memory-card ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.memory-card li {
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed #dee2e6;
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+.dark-theme .memory-card li {
+    border-bottom: 1px dashed #444;
+}
+
+.memory-card li:before {
+    content: "★";
+    color: var(--gold-color);
+    position: absolute;
+    left: 0;
+}
+
+.counter-container {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    border-radius: 20px;
+    color: white;
+    box-shadow: var(--shadow);
+}
+
+.counter-box {
+    padding: 1rem;
+}
+
+.counter-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.counter-label {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* Footer */
+.footer {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+}
+
+/* Botones personalizados */
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    border: none;
+    padding: 0.75rem 2rem;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(13, 110, 253, 0.3);
+}
+
+.btn-outline-primary {
+    border-radius: 50px;
+    padding: 0.5rem 1.5rem;
+}
+
+/* Animaciones generales */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content, .message-card, .gallery-item, .memory-card {
+    animation: fadeInUp 1s ease-out;
+}
+
+/* Ajustes responsive */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+    
+    .hero-content h2 {
+        font-size: 2.5rem;
+    }
+    
+    .edad-box .numero {
+        font-size: 3rem;
+    }
+    
+    .counter-number {
+        font-size: 2rem;
+    }
+    
+    .signature {
+        font-size: 1.5rem;
+    }
+}
