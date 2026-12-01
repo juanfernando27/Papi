@@ -1,0 +1,1 @@
+{"name":"papi-50-homenaje","version":"2.0.0","private":true,"description":"Un homenaje familiar a los 50 años de Papá","scripts":{"dev":"node scripts/serve.mjs","build":"node scripts/build.mjs","check":"node scripts/check.mjs"}}

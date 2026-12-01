@@ -1,0 +1,11 @@
+node_modules/
+.vercel/
+.env
+.env.*
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/config.local.json
+
+.vercel
+.env*
